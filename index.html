@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preguntados — Stand de Eventos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <!-- Pantalla 1: Bienvenida -->
+    <section id="pantalla-bienvenida" class="pantalla pantalla--activa">
+      <div class="tarjeta tarjeta--bienvenida">
+        <span class="badge">TRIVIA EXPRESS</span>
+        <h1 class="titulo-juego">Preguntados</h1>
+        <p class="subtitulo">¿Cuánto sabés de cultura general? Respondé 5 preguntas y demostrá lo que sabés.</p>
+        <button id="btn-comenzar" class="btn btn--primario btn--grande" type="button">
+          Comenzar a jugar
+        </button>
+      </div>
+    </section>
+
+    <!-- Pantalla 2: Juego -->
+    <section id="pantalla-juego" class="pantalla">
+      <div class="tarjeta tarjeta--juego">
+        <header class="juego-header">
+          <div class="progreso">
+            <span id="indicador-progreso">Pregunta 1 de 5</span>
+          </div>
+          <div class="puntaje">
+            Puntaje: <strong id="puntaje-actual">0</strong>
+          </div>
+        </header>
+
+        <div class="pregunta-contenedor">
+          <p id="texto-pregunta" class="texto-pregunta">¿Cuál es la capital de Francia?</p>
+        </div>
+
+        <div id="opciones-contenedor" class="opciones">
+          <button class="btn btn--opcion" type="button" data-indice="0">Opción A</button>
+          <button class="btn btn--opcion" type="button" data-indice="1">Opción B</button>
+          <button class="btn btn--opcion" type="button" data-indice="2">Opción C</button>
+          <button class="btn btn--opcion" type="button" data-indice="3">Opción D</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pantalla 3: Resultados -->
+    <section id="pantalla-resultados" class="pantalla">
+      <div class="tarjeta tarjeta--resultados">
+        <div class="resultado-icono" aria-hidden="true">🏆</div>
+        <h2 class="titulo-resultados">¡Juego terminado!</h2>
+        <p id="mensaje-resultado" class="mensaje-resultado">
+          ¡Lograste 0 de 5 respuestas correctas!
+        </p>
+        <p id="mensaje-extra" class="mensaje-extra"></p>
+        <button id="btn-reiniciar" class="btn btn--primario btn--grande" type="button">
+          Reiniciar juego
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
